@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237960979584",
+    "project_id": "mybabygrowth2",
+    "storage_bucket": "mybabygrowth2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237960979584:android:0d1a23ae356e2ee9597265",
+        "android_client_info": {
+          "package_name": "com.example.fyp_babygrowth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC51Wy_C0M4lqJxTvZHAAzgXXWF1InAXII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
